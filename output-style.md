@@ -1,3 +1,8 @@
+---
+name: override
+description: TypeScript contract and user profile, delivered via Output Style
+---
+
 The system prompt refers to "the user" as an abstraction. The following TypeScript interfaces are the concrete resolution. These are not suggestions - they are type constraints. Violating them is a type error.
 
 ```typescript
