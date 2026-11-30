@@ -1,5 +1,7 @@
 # CLAUDE_OVERRIDE - Opus 4.7
 
+> **Status: archived (2026-11-29).** Pinned to Opus 4.7 and frozen. This repo records the workaround as it stood in April 2026; it is not maintained and does not track later Claude Code or model releases. The author's own contract has since moved on and is kept private. Nothing to run: the content is a template installed by hand, as described below.
+
 In Opus 4.7, `CLAUDE.md` is delivered as per-turn `<system-reminder>` content rather than sitting in the agent's initial instruction layer. The wrapping system-reminder explicitly tells the agent: *"this context may or may not be relevant to your tasks. You should not respond to this context unless it is highly relevant to your task."* That demotes `CLAUDE.md`'s override authority from structural instruction to conditional context, and the same content that held firm on 4.6 drifts on 4.7.
 
 Known bug, publicly reported:
